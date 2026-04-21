@@ -23,7 +23,7 @@ setup(
     package_data={"": ["examples/**"]},
     python_requires=">=3.11",
     install_requires=[
-        "lxml==5.3.1",
+        "lxml==6.1.0",
     ],
     extras_require={
         "dev": [
